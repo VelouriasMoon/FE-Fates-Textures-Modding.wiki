@@ -1,4 +1,4 @@
-| Class_Name_AntiBoxSquish	| JID_Kanji_AntiBoxSquish	| Body Model uBody_[M/F]_	| Outer Model uDres_[M/F]_	| Mount Model uRide_R_	| Mount Outer udres_R_	| Accessory 1					| Accessory 3	| Accessory 3 |
+| Class_Name_AntiBoxSquish	| JID_Kanji_AntiBoxSquish	| Body Model uBody_[M/F]_	| Outer Model uDres_[M/F]_	| Mount Model uRide_R_	| Mount Outer udres_R_	| Accessory 1					| Accessory 2	| Accessory 3 |
 | ---						| --- 						| ---						| ---						| ---					| ---					| ---							| ---			| --- |
 Nohr Noble Male				| JID_ダークブラッド男			| uBody_M_load_2			| uDres_M_load_upp2_0		| ---					| ---					| acc_Shieldloadu2M_(r_arm1)	| ---			| ---
 Nohr Noble Female			| JID_ダークブラッド女			| uBody_F_load_2			| uDres_F_load_upp2_0		| ---					| ---					| acc_Shieldloadu2F_(r_arm1)	| ---			| ---
