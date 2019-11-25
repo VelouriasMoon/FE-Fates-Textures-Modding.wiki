@@ -88,7 +88,7 @@ ch300	| Iago		| AID_
 ch301	| Zola		| AID_
 ch302	| Hans		| AID_
 ch305	| Kilma		| AID_
-ch310	| Daniella	| AID_
+ch310	| Daniella	| AID_ダニエラ
 ch311	| Haitaka	| AID_
 ch312	| Lloyd		| AID_
 ch313	| Gazzak	| AID_
