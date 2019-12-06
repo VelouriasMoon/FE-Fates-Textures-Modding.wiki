@@ -155,3 +155,49 @@
 | Subaki's Pike	| IID_ツバキの金薙刀	| wep_lc038		| 
 | Oboro's Spear	| IID_オボロの漆薙刀	| wep_lc039		| 
 
+# Axes and Clubs
+
+| Weapon_Name	| Weapon_IID 		| Weapon_Model 	|
+| ---			| --- 				| ---			|
+| Bronze Axe	| IID_青銅の斧		| wep_ax001		| 
+| Iron Axe		| IID_鉄の斧			| wep_ax002		| 
+| Steel Axe		| IID_鋼の斧			| wep_ax003		| 
+| Silver Axe	| IID_銀の斧			| wep_ax004		| 
+| Brave Axe		| IID_勇者の斧		| wep_ax005		| 
+| Hand Axe		| IID_手斧			| wep_ax006		| 
+| Tomahawk		| IID_トマホーク		| wep_ax007		| 
+| Hammer		| IID_ハンマー		| wep_ax008		| 
+| Bolt Axe		| IID_ボルトアクス		| wep_ax009		| 
+| Killer Axe	| IID_キラーアクス		| wep_ax010		| 
+| Bolverk		| IID_ベルヴェルク		| wep_ax011		| 
+| Brass Club	| IID_青銅の金棒		| wep_ax012		| 
+| Iron Club		| IID_鉄の金棒		| wep_ax013		| 
+| Steel Club	| IID_鋼の金棒		| wep_ax014		| 
+| Silver Club	| IID_銀の金棒		| wep_ax015		| 
+| Venge Club	| IID_武者の金棒		| wep_ax016		| 
+| Pike-Ruin Club	| IID_槍砕きの金棒	| wep_ax017		| 
+| Dual Club		| IID_逆金棒			| wep_ax018		| 
+| Great Club	| IID_大金棒			| wep_ax019		| 
+| Throwing Club	| IID_投げ棒			| wep_ax020		| 
+| Battering Club	| IID_破城の投げ棒	| wep_ax021		| 
+| Iron Star Axe	| IID_鉄の投撃斧		| wep_ax022		| 
+| Steel Star Axe	| IID_鋼の投撃斧		| wep_ax023		| 
+| Silver Star Axe	| IID_銀の投撃斧		| wep_ax024		| 
+| Aurgelmir		| IID_アウルゲルミル	| wep_ax025		| 
+| Raider Axe	| IID_追い剥ぎの斧	| wep_ax026		| 
+| Frying Pan	| IID_フライパン		| wep_ax027		| 
+| Bone Axe		| IID_獣の骨			| wep_ax028		| 
+| Berserker's Axe	| IID_狂戦士の斧		| wep_ax029		| 
+| Camilla's Axe	| IID_カミラの艶斧		| wep_ax030		| 
+| Arthur's Axe	| IID_ハロルドの雄斧	| wep_ax031		| 
+| Berkuka's Axe	| IID_ベルカの殺斧		| wep_ax032		| 
+| Iron Mace		| IID_鉄の投撃金棒	| wep_ax033		| 
+| Steel Mace	| IID_鋼の投撃金棒	| wep_ax034		| 
+| Silver Mace	| IID_銀の投撃金棒	| wep_ax035		| 
+| Carp Streamer	| IID_鯉のぼり		| wep_ax036		| 
+| Hoe			| IID_クワ			| wep_ax037		| 
+| Adament Club	| IID_金剛の金棒		| wep_ax038		| 
+| Rinkah's Club	| IID_リンカの金棒		| wep_ax039		| 
+| Ryoma's Club	| IID_リョウマの鍛錬棒	| wep_ax040		| 
+| Fuga's Club	| IID_フウガの疾風金棒	| wep_ax041		| 
+
