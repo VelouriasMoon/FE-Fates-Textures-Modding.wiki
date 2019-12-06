@@ -1,0 +1,157 @@
+
+
+# Swords and Katanas
+
+| Weapon_Name	| Weapon_IID 		| Weapon_Model 	|
+| ---			| --- 				| ---			| 
+| Bronze Sword	| IID_青銅の剣		| wep_sw001		| 
+| Iron Sword	| IID_鉄の剣			| wep_sw002		| 
+| Steel Sword	| IID_鋼の剣			| wep_sw003		| 
+| Silver Sword	| IID_銀の剣			| wep_sw004		| 
+| Brave Sword	| IID_勇者の剣		| wep_sw005		| 
+| Armorslayer	| IID_アーマーキラー	| wep_sw006		| 
+| Wyrmslayer	| IID_ドラゴンキラー	| wep_sw007		| 
+| Killing Edge	| IID_キルソード		| wep_sw008		| 
+| Levin Sword	| IID_サンダーソード	| wep_sw009		| 
+| Ganglari		| IID_ガングレリ		| wep_sw010		| 
+| Ganglari(playable)	| IID_真ガングレリ		| wep_sw010		| 
+| Siegfried		| IID_ジークフリート		| wep_sw011		| 
+| Brass Katana	| IID_青銅の刀		| wep_sw012		| 
+| Iron Katana	| IID_鉄の刀			| wep_sw013		| 
+| Steal Katana	| IID_鋼の刀			| wep_sw014		| 
+| Silver Katana	| IID_銀の刀			| wep_sw015		| 
+| Venge Katana	| IID_武者の刀		| wep_sw016		| 
+| Axe Splitter	| IID_斧斬りの刀		| wep_sw017		| 
+| Dual Katana	| IID_逆刀			| wep_sw018		| 
+| Practice Katana	| IID_居合刀			| wep_sw019		| 
+| Kodachi		| IID_小太刀			| wep_sw020		| 
+| Wakizashi		| IID_飛刀			| wep_sw021		| 
+| Spirit Katana	| IID_霊刀			| wep_sw022		| 
+| Yato			| IID_夜刀神			| wep_sw023		| 
+| Noble Yato	| IID_夜刀神・空夜	| wep_sw024		| 
+| Blazing Yato	| IID_夜刀神・白夜	| wep_sw025		| 
+| Grim Yato		| IID_夜刀神・長夜	| wep_sw026		| 
+| Shadow Yato	| IID_夜刀神・暗夜	| wep_sw027		| 
+| Alpha Yato	| IID_夜刀神・幻夜	| wep_sw028		| 
+| Omega Yato	| IID_夜刀神・終夜	| wep_sw029A	| 
+| Raijinto		| IID_雷神刀			| wep_sw030		| 
+| Iron Kukri	| IID_鉄の投撃剣		| wep_sw031		| 
+| Steel Kukri	| IID_鋼の投撃剣		| wep_sw032		| 
+| Silver Kukri	| IID_銀の投撃剣		| wep_sw033		| 
+| Bottle		| IID_ワインボトル		| wep_sw034		| 
+| Umbrella		| IID_洋傘			| wep_sw035		| 
+| Nohrian Blade	| IID_暗夜の漆黒剣	| wep_sw036		| 
+| Leo's Iceblade	| IID_レオンの冷剣		| wep_sw037		| 
+| Selena's Blade	| IID_ルーナの鋭剣	| wep_sw038		| 
+| Laslow's Blade	| IID_ラズワルドの舞剣	| wep_sw039		| 
+| Iron Katti	| IID_鉄の投撃刀		| wep_sw040		| 
+| Steel Katti	| IID_鋼の投撃刀		| wep_sw041		| 
+| Silver Katti	| IID_銀の投撃刀		| wep_sw042		| 
+| Hagakura Blade	| IID_葉隠			| wep_sw043		| 
+| Raider Katana	| IID_追い剥ぎの刀	| wep_sw044		| 
+| Daikon Radish	| IID_大根			| wep_sw045		| 
+| Parasol		| IID_和傘			| wep_sw046		| 
+| Sunrise Katana	| IID_白夜の霞刀		| wep_sw047		| 
+| Takumi's Shinai	| IID_タクミの竹刀		| wep_sw048		| 
+| Hana's Katana	| IID_カザハナの麗刀	| wep_sw049		| 
+| Hinata's Katana	| IID_ヒナタの猛刀		| wep_sw050		| 
+| Parallel Falchion	| IID_裏剣ファルシオン	| wep_sw051		| 
+| Lucina's Estoc	| IID_ルキナの模擬剣	| wep_sw051		| 
+| Falchion		| IID_神剣ファルシオン	| wep_sw052		| 
+| Marth's Spatha	| IID_マルスの模擬剣	| wep_sw052		| 
+| Ike's Backup	| IID_アイクの模擬剣	| wep_sw053		| 
+
+# Swordmaster Second Blade
+
+| Weapon_Name		| Weapon_IID 		| Condition 1 	| Weapon_Model_2 	| Attack Animation 	|
+| ---				| --- 				| ---			| ---				| ---				|
+| Venge Katana		| IID_武者の刀		| 2JID_剣聖		| wep_sw016			| _sw2				|
+| Axe Splitter		| IID_斧斬りの刀		| 2JID_剣聖		| wep_sw017			| _sw2				|
+| Spirit Katana		| IID_霊刀			| 2JID_剣聖		| wep_sw022			| _sw2				|
+| Hagakura Blade	| IID_葉隠			| 2JID_剣聖		| wep_sw043			| _sw2				|
+| Daikon Radish		| IID_大根			| 2JID_剣聖		| wep_sw045			| _sw2				|
+| Sunrise Katana	| IID_白夜の霞刀		| 2JID_剣聖		| wep_sw047			| _sw2				|
+| Hana's Katana		| IID_カザハナの麗刀	| 2JID_剣聖		| wep_sw049			| _sw2				|
+| Hinata's Katana	| IID_ヒナタの猛刀		| 2JID_剣聖		| wep_sw050			| _sw2				|
+
+
+# Daggers and Shurikens
+
+| Weapon_Name	| Weapon_IID 		| Weapon_Model 	|
+| ---			| --- 				| ---			| 
+| Bronze Dagger	| IID_青銅の暗器		| wep_dg001		| 
+| Iron Dagger	| IID_鉄の暗器		| wep_dg002		| 
+| Steel Dagger	| IID_鋼の暗器		| wep_dg003		| 
+| Silver Dagger	| IID_銀の暗器		| wep_dg004		| 
+| Soldier's Knife	| IID_強者の暗器		| wep_dg005		| 
+| Fruit Knife	| IID_果物ナイフ		| wep_dg006		| 
+| Hunter's Knife	| IID_獣狩りの暗器	| wep_dg007		| 
+| Kris Knife	| IID_クリスナイフ		| wep_dg008		| 
+| Brass Shuriken	| IID_青銅の手裏剣	| wep_dg009		| 
+| Iron Shuriken	| IID_鉄の手裏剣		| wep_dg010		| 
+| Steel Shuriken	| IID_鋼の手裏剣		| wep_dg011		| 
+| Silver Shuriken	| IID_銀の手裏剣		| wep_dg012		| 
+| Spy's Shuriken	| IID_巧者の手裏剣	| wep_dg013		| 
+| Dual Shuriken	| IID_逆手裏剣		| wep_dg014		| 
+| Sting Shuriken	| IID_針手裏剣		| wep_dg015		| 
+| Barb Shuriken	| IID_暗殺手裏剣		| wep_dg016		| 
+| Flame Shuriken	| IID_爆炎手裏剣		| wep_dg017		| 
+| Raider Knife	| IID_追い剥ぎナイフ	| wep_dg018		| 
+| Quill Pen		| IID_羽ペン			| wep_dg019		| 
+| Stale Bread	| IID_固いパン		| wep_dg020		| 
+| Votive Candle	| IID_祈りのロウソク	| wep_dg021		| 
+| Sacrificial Knife	| IID_死を呼ぶナイフ	| wep_dg022		| 
+| Felicia's Plate	| IID_フェリシアの氷皿	| wep_dg023		| 
+| Jakob's Tray	| IID_ジョーカーの食器	| wep_dg024		| 
+| Chakram		| IID_朧			| wep_dg025		| 
+| Chopstick		| IID_菜箸			| wep_dg026		| 
+| Hiar Pin		| IID_かんざし		| wep_dg027		| 
+| Caltrop(Wrong IID)	| IID_撒きびし		| wep_dg028		| 
+| Kaze's Needle	| IID_スズカゼの疾風針	| wep_dg029		| 
+| Saizo's Star	| IID_サイゾウの爆炎針	| wep_dg030		| 
+| Kagero's Dart	| IID_カゲロウの眩惑針	| wep_dg031		| 
+
+# Lances and Naginatas
+
+| Weapon_Name	| Weapon_IID 		| Weapon_Model 	|
+| ---			| --- 				| ---			|  
+| Bronze Lance	| IID_青銅の槍		| wep_lc001		| 
+| Iron Lance	| IID_鉄の槍			| wep_lc002		| 
+| Steel Lance	| IID_鋼の槍			| wep_lc003		| 
+| Silver Lance	| IID_銀の槍			| wep_lc004		| 
+| Brave Lance	| IID_勇者の槍		| wep_lc005		| 
+| Javalin		| IID_手槍			| wep_lc006		| 
+| Spear			| IID_スレンドスピア		| wep_lc007		| 
+| Beast Killer	| IID_ビーストキラー	| wep_lc008		| 
+| Killer Lance	| IID_キラーランス		| wep_lc009		| 
+| Blessed Lance	| IID_聖なる槍		| wep_lc010		| 
+| Brass Naginata	| IID_青銅の薙刀		| wep_lc011		| 
+| Iron Naginata	| IID_鉄の薙刀		| wep_lc012		| 
+| Steel Naginata	| IID_鋼の薙刀		| wep_lc013		| 
+| Silver Naginata	| IID_銀の薙刀		| wep_lc014		| 
+| Venge Naginata	| IID_武者の薙刀		| wep_lc015		| 
+| Swordcatcher	| IID_剣薙ぎの薙刀	| wep_lc016		| 
+| Dual Naginata	| IID_逆薙刀			| wep_lc017		| 
+| Guard Naginata	| IID_守りの薙刀		| wep_lc018		| 
+| Bolt Naginata	| IID_神雷の薙刀		| wep_lc019		| 
+| Iron Javalin	| IID_鉄の投撃槍		| wep_lc020		| 
+| Steel Javalin	| IID_鋼の投撃槍		| wep_lc021		| 
+| Silver Javalin	| IID_銀の投撃槍		| wep_lc022		| 
+| Broom			| IID_ほうき			| wep_lc023		| 
+| Stick			| IID_小枝			| wep_lc024		| 
+| Hexlock Lance	| IID_魔封じの槍		| wep_lc025		| 
+| Xander's Lance	| IID_マークスの指南槍	| wep_lc026		| 
+| Effie's Lance	| IID_エルフィの大槍	| wep_lc027		| 
+| Peri's Lance	| IID_ピエリの小槍		| wep_lc028		| 
+| Iron Nageyari	| IID_鉄の投撃薙刀	| wep_lc029		| 
+| Steel Nageyari	| IID_鋼の投撃薙刀	| wep_lc030		| 
+| Silver Nageyari	| IID_銀の投撃薙刀	| wep_lc031		| 
+| Waterwheel	| IID_水車			| wep_lc032		| 
+| Raider Naginata	| IID_追い剥ぎの薙刀	| wep_lc033		| 
+| Bamboo Pole	| IID_竹竿			| wep_lc034		| 
+| Pine Branch	| IID_松の木			| wep_lc035		| 
+| Bold Naginata	| IID_捨て身の薙刀	| wep_lc036		| 
+| Hinoka's Spear	| IID_ヒノカの紅薙刀	| wep_lc037		| 
+| Subaki's Pike	| IID_ツバキの金薙刀	| wep_lc038		| 
+| Oboro's Spear	| IID_オボロの漆薙刀	| wep_lc039		| 
+
