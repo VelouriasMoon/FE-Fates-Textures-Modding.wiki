@@ -197,7 +197,52 @@
 | Carp Streamer	| IID_鯉のぼり		| wep_ax036		| 
 | Hoe			| IID_クワ			| wep_ax037		| 
 | Adament Club	| IID_金剛の金棒		| wep_ax038		| 
-| Rinkah's Club	| IID_リンカの金棒		| wep_ax039		| 
+| Rinkah's Club(Wrong IID)	| IID_リンカの金棒		| wep_ax039		| 
 | Ryoma's Club	| IID_リョウマの鍛錬棒	| wep_ax040		| 
 | Fuga's Club	| IID_フウガの疾風金棒	| wep_ax041		| 
+
+# Bows and Yumis
+
+| Weapon_Name	| Weapon_IID 		| Weapon_Model 	| Weapon_Model_Other| Accessory_1			|
+| ---			| --- 				| ---			| ---				| ---					|
+| Bronze Bow	| IID_青銅の弓		| wep_ar001		| wep_bw001A		| wep_arbox001_(acc_ar)	|
+| Iron Bow		| IID_鉄の弓			| wep_ar002		| wep_bw002A		| wep_arbox002_(acc_ar)	|
+| Steel Bow		| IID_鋼の弓			| wep_ar003		| wep_bw003A		| wep_arbox003_(acc_ar)	|
+| Silver Bow	| IID_銀の弓			| wep_ar004		| wep_bw004A		| wep_arbox004_(acc_ar)	|
+| Crescent Bow	| IID_強者の弓		| wep_ar005		| wep_bw005A		| wep_arbox005_(acc_ar)	|
+| Killer Bow	| IID_キラーボウ		| wep_ar006		| wep_bw006A		| wep_arbox006_(acc_ar)	|
+| Blessed Bow	| IID_聖なる弓		| wep_ar007		| wep_bw007A		| wep_arbox007_(acc_ar)	|
+| Mini Bow		| IID_ショートボウ		| wep_ar008		| wep_bw008A		| wep_arbox008_(acc_ar)	|
+| Shining Bow	| IID_シャイニングボウ	| wep_ar009		| wep_bw009A		| wep_arbox009_(acc_ar)	|
+| Brass Yumi	| IID_青銅の和弓		| wep_ar010		| wep_bw010B		| wep_arbox010_(acc_ar)	|
+| Iron Yumi		| IID_鉄の和弓		| wep_ar011		| wep_bw011B		| wep_arbox011_(acc_ar)	|
+| Steel Yumi	| IID_鋼の和弓		| wep_ar012		| wep_bw012B		| wep_arbox012_(acc_ar)	|
+| Silver Yumi	| IID_銀の和弓		| wep_ar013		| wep_bw013B		| wep_arbox013_(acc_ar)	|
+| Spy's Yumi	| IID_巧者の和弓		| wep_ar014		| wep_bw014B		| wep_arbox014_(acc_ar)	|
+| Dual Yumi		| IID_逆和弓			| wep_ar015		| wep_bw015B		| wep_arbox015_(acc_ar)	|
+| Illusory Yumi	| IID_明鏡の和弓		| wep_ar016		| wep_bw016B		| wep_arbox016_(acc_ar)	|
+| Surefire Yumi	| IID_必中の和弓		| wep_ar017		| wep_bw017B		| wep_arbox017_(acc_ar)	|
+| Fujin Yumi	| IID_風神弓			| wep_ar018A	| wep_bw018B		| wep_arbox018_(acc_ar)	|
+| Sakdi			| IID_スカディ			| wep_ar019A	| wep_bw019B		| wep_arbox019_(acc_ar)	|
+| Iron Shortbow	| IID_鉄の近撃弓		| wep_ar020		| wep_bw020A		| wep_arbox020_(acc_ar)	|
+| Steel Shortbow	| IID_鋼の近撃弓		| wep_ar021		| wep_bw021A		| wep_arbox021_(acc_ar)	|
+| Silver Shortbow	| IID_銀の近撃弓		| wep_ar022		| wep_bw022A		| wep_arbox022_(acc_ar)	|
+| Runner Bow	| IID_ゴムの弓		| wep_ar023		| wep_bw023A		| wep_arbox023_(acc_ar)	|
+| Violin Bow	| IID_バイオリンの弓	| wep_ar024		| wep_bw024A		| wep_arbox024_(acc_ar)	|
+| Cupid Bow		| IID_キューピッドの弓	| wep_ar025		| wep_bw025A		| wep_arbox025_(acc_ar)	|
+| Hunter's Bow	| IID_狩人の弓		| wep_ar026		| wep_bw026A		| wep_arbox026_(acc_ar)	|
+| Anna's Bow	| IID_アンナの福弓		| wep_ar027		| wep_bw027A		| wep_arbox027_(acc_ar)	|
+| Niles's Bow	| IID_ゼロの虐弓		| wep_ar028		| wep_bw028A		| wep_arbox028_(acc_ar)	|
+| Iron Hankyu	| IID_鉄の近撃和弓	| wep_ar029		| wep_bw029B		| wep_arbox029_(acc_ar)	|
+| Steel Hankyu	| IID_鋼の近撃和弓	| wep_ar030		| wep_bw030B		| wep_arbox030_(acc_ar)	|
+| Silver Hankyu	| IID_銀の近撃和弓	| wep_ar031		| wep_bw031B		| wep_arbox031_(acc_ar)	|
+| Pursuer		| IID_残心			| wep_ar032		| wep_bw032B		| wep_arbox032_(acc_ar)	|
+| Fujin Yumi(Bronze)	| IID_風神弓（青銅）	| wep_ar033A	| wep_bw033B		| wep_arbox033_(acc_ar)	|
+| Raider Yumi	| IID_追い剥ぎの和弓	| wep_ar034		| wep_bw034B		| wep_arbox034_(acc_ar)	|
+| Bamboo Yumi(Wrong IID)	| IID_竹の弓			| wep_ar035		| wep_bw035B		| wep_arbox035_(acc_ar)	|
+| Spellbane Yumi	| IID_破魔矢			| wep_ar036		| wep_bw036B		| wep_arbox036_(acc_ar)	|
+| Harp Yumi(Wrong IID)	| IID_琵琶の弓		| wep_ar037		| wep_bw037B		| wep_arbox037_(acc_ar)	|
+| Sidelong Yumi(Wrong IID)	| IID_早業の和弓		| wep_ar038		| wep_bw038B		| wep_arbox038_(acc_ar)	|
+| Mikoto's Yumi	| IID_ミコトの霊弓		| wep_ar039		| wep_bw039B		| wep_arbox039_(acc_ar)	|
+| Setsuna's Yumi	| IID_セツナの緩弓		| wep_ar040		| wep_bw040B		| wep_arbox040_(acc_ar)	|
 
