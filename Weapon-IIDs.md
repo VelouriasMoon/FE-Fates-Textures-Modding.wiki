@@ -1,3 +1,12 @@
+# Wrong IIDs
+Some Weapons have the wrong IID set in the ROM1 and thus do not show their unique models and default to Bronze/Brass. This can be fixed by changing the IID in either the ROM1 or Gamedata so that both files match 
+| Weapon_Name		| ROM1_IID		| GameData_IID 		|
+| ---				| ---			| ---				|
+| Caltrop			| IID_撒きびし	| IID_撒菱			|
+| Rinkah's Club		| IID_リンカの金棒	| IID_リンカの鬼金棒	|
+| Bamboo Yumi		| IID_竹の弓		| IID_竹の和弓		|
+| Harp Yumi			| IID_琵琶の弓	| IID_琵琶の和弓		|
+| Sidelong Yumi		| IID_早業の和弓	| IID_横撃ちの和弓	|
 
 
 # Swords and Katanas
