@@ -203,7 +203,7 @@
 
 # Bows and Yumis
 
-| Weapon_Name	| Weapon_IID_____	| Weapon_Model 	| Weapon_Model_Other| Accessory_1			|
+| Weapon_Name	| Weapon_IID__________	| Weapon_Model 	| Weapon_Model_Other| Accessory_1			|
 | ---			| --- 				| ---			| ---				| ---					|
 | Bronze Bow	| IID_青銅の弓		| wep_ar001		| wep_bw001A		| wep_arbox001_(acc_ar)	|
 | Iron Bow		| IID_鉄の弓			| wep_ar002		| wep_bw002A		| wep_arbox002_(acc_ar)	|
