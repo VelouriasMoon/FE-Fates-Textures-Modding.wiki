@@ -1,5 +1,6 @@
 # Wrong IIDs
-Some Weapons have the wrong IID set in the ROM1 and thus do not show their unique models and default to Bronze/Brass. This can be fixed by changing the IID in either the ROM1 or Gamedata so that both files match 
+Some Weapons have the wrong IID set in the ROM1 and thus do not show their unique models and default to Bronze/Brass. This can be fixed by changing the IID in either the ROM1 or Gamedata so that both files match.
+ 
 | Weapon_Name		| ROM1_IID		| GameData_IID 		|
 | ---				| ---			| ---				|
 | Caltrop			| IID_撒きびし	| IID_撒菱			|
