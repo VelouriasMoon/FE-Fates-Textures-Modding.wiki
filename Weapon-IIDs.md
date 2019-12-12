@@ -256,3 +256,44 @@ Some Weapons have the wrong IID set in the ROM1 and thus do not show their uniqu
 | Mikoto's Yumi	| IID_ミコトの霊弓		| wep_ar039		| wep_bw039B		| wep_arbox039_(acc_ar)	|
 | Setsuna's Yumi	| IID_セツナの緩弓		| wep_ar040		| wep_bw040B		| wep_arbox040_(acc_ar)	|
 
+# Tomes and Scrolls
+
+| Weapon_Name	| Weapon_IID 		| Weapon_Model 	| Visual_Effect		|
+| ---			| --- 				| ---			| ---				|
+| Fire			| IID_ファイアー		| wep_mg001A	| Mag_ファイアー0		|
+| Thunder		| IID_サンダー		| wep_mg002A	| Mag_サンダー		|
+| Fimbulvetr	| IID_フィンブル		| wep_mg003A	| Mag_フィンブル		|
+| Ragnarok		| IID_ライナロック		| wep_mg004A	| Mag_ライナロック		|
+| Ginnungagap	| IID_ユグドラシル		| wep_mg005A	| Mag_ユグドラシル		|
+| Excalibur		| IID_エクスカリバー		| wep_mg006A	| Mag_エクスカリバー		|
+| Lightning		| IID_ライトニング		| wep_mg007A	| Mag_ライトニング0		|
+| Mjolnir		| IID_ミョルニル		| wep_mg008A	| Mag_ミョルニル		|
+| Nosferatu		| IID_リザイア			| wep_mg009A	| Mag_リザイア			|
+| Brynhildr		| IID_ブリュンヒルデ		| wep_mg012A	| Mag_ブリュンヒルデ		|
+| Disrobing Gale	| IID_ローバー		| wep_mg022A	| Mag_ローバー0		|
+| Ember			| IID_プチファイアー		| wep_mg023A	| Mag_プチファイアー0	|
+| Missiletainn	| IID_ミステルトィン		| wep_mg024A	| Mag_フィンブル		|
+| Speed Thunder	| IID_ブーストサンダー	| wep_mg025A	| Mag_ブーストサンダー0	|
+| Moonlight		| IID_ムーンライト		| wep_mg026A	| Mag_ムーンライト0		|
+| Lago's Tome	| IID_マクベスの惑書	| wep_mg027A	| Mag_マクベスの惑書	|
+| Odin's Grimoire	| IID_オーディンの黒書	| wep_mg028A	| Mag_オーディンの黒書	|
+| Thoron		| IID_雷書トロン		| wep_mg037A	| Mag_ライトニング0		|
+| Robin's Primer(Missing Effect)	| IID_ルフレの写本		| wep_mg037A	| 					|
+| Rat Spirit	| IID_鼠神・子		| wep_mg013B	| Crs_子0			|
+| Ox Spirit		| IID_牛神・丑		| wep_mg014B	| Crs_丑0			|
+| Tiger Spirit	| IID_虎神・寅		| wep_mg015B	| Crs_寅0			|
+| Rabbit Spirit	| IID_兎神・卯		| wep_mg016B	| Crs_卯0			|
+| Dragon Spirit	| IID_龍神・辰		| wep_mg017B	| Crs_辰0			|
+| Calamity Gate	| IID_逆神・丑寅		| wep_mg018B	| Crs_丑寅0			|
+| Snake Spirit	| IID_蛇神・巳		| wep_mg019B	| Crs_巳0			|
+| Horse Spirit	| IID_馬神・午		| wep_mg020B	| Crs_午0			|
+| Sheep Spirit	| IID_羊神・未		| wep_mg021B	| Crs_未0			|
+| Paper			| IID_紙			| wep_mg029B	| Crs_紙0			|
+| Malevolent Text	| IID_古びた書物		| wep_mg030B	| Crs_古びた書物0		|
+| Monkey Spirit	| IID_猿神・申		| wep_mg031B	| Crs_申0			|
+| Bird Spirit	| IID_鳥神・酉		| wep_mg032B	| Crs_酉0			|
+| Ink Painting	| IID_虹の賢者の墨絵	| wep_mg033B	| Crs_墨絵0			|
+| Izana's Scroll	| IID_イザナの古呪		| wep_mg034B	| Crs_イザナの古呪0	|
+| Dog Spirit(Unimplemented)	| IID_犬神・戌		| wep_mg035B	| Crs_戌0			|
+| Pig Spirit(Unimplemented)	| IID_猪神・亥		| wep_mg036B	| Crs_亥0			|
+
