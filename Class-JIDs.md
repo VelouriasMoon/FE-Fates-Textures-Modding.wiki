@@ -102,7 +102,7 @@ Kitsune Male				| JID_妖狐男					| uBody_M_foxn_1			| uDres_M_foxn_low1_1		| 
 Kitsune Female				| JID_妖狐女					| uBody_F_foxn_0			| ---						| ---					| ---					| acc_Tailfoxyl1ch147_(hip$0#0)	| ---			| ---
 Nine-Tails Male				| JID_九尾の狐男				| uBody_M_foxn_2			| uDres_M_foxn_upp1_2		| ---					| ---					| acc_Tailfoxyu1M_(hip$0#0)		| acc_Hatfoxnu1M_(head-hair)	| ---
 Nine-Tails Female			| JID_九尾の狐女				| uBody_F_foxn_0			| ---						| ---					| ---					| acc_Tailfoxyl1ch147_(hip$0#0)	| ---			| ---
-Sonstress					| JID_歌姫女					| uBody_F_star_0			| uDres_F_star_low1_0		| ---					| ---					| ---							| ---			| ---
+Songstress					| JID_歌姫女					| uBody_F_star_0			| uDres_F_star_low1_0		| ---					| ---					| ---							| ---			| ---
 Villager Male				| JID_村人男					| uBody_M_folk_0			| uDres_M_folk_low1_0		| ---					| ---					| acc_Hatfolkl1M_(head#1)		| ---			| ---
 Villager Female				| JID_村人女					| uBody_F_folk_0			| uDres_F_folk_low1_0		| ---					| ---					| acc_Hatfolkl1F_(head#1)		| ---			| ---
 Lancer						| JID_ランサー男				| uBody_M_kgt0_0			| uDres_M_kgt0_low1_0		| ---					| ---					| acc_Hatkgt0l1M_(head)			| acc_Shieldkgt0l1M_(l_arm2)	| ---
